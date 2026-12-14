@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "login": "control",
+      "password": "1234",
+      "name": "Иванов Иван Иванович",
+      "email": "IvanovIvan@hq.tatneft.ru",
+      "role": "Входной контроль"
+    },
+    {
+      "login": "lab",
+      "password": "5678",
+      "name": "Сафин Илья Ринатович",
+      "email": "SafinIlya@hq.tatneft.ru",
+      "role": "Лаборатория"
+    }
+  ],
+  "tag": "ED 17713D",
+  "sample": {
+    "НГДУ": "\"Елховнефть\"",
+    "Цех": "Цех по добыче сверхвязкой нефти №6",
+    "Номер скважины": "19010",
+    "Дата и время": "14.03.25 18:31"
+  },
+  "reasons": [
+    "Объем пробы выше плеч бутылки",
+    "Нестандартная тара",
+    "Малый объем пробы в бутылке",
+    "Треснутая бутылка"
+  ],
+  "settings": [
+    "ArcConnectionTime",
+    "AnalysisResultUrl",
+    "Адрес типов анализов",
+    "ArmitsConnectionTime",
+    "Адрес API",
+    "Адрес проверки NFC",
+    "MeasureCommentsUrl",
+    "MeasureImplemetersUrl",
+    "MeasureMethodsUrl",
+    "OrganizeTypesUrl"
+  ]
+}
